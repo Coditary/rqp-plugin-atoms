@@ -1,0 +1,8 @@
+{
+  "formatVersion": 1,
+  "name": "atoms",
+  "version": "0.1.0",
+  "summary": "ReqPack wrapper for Scilab ATOMS toolboxes",
+  "description": "ReqPack Lua wrapper plugin for Scilab ATOMS using batch Scilab execution with shared ReqPack-managed SCIHOME and cache paths.",
+  "license": "MIT"
+}
